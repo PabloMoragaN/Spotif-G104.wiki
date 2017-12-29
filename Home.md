@@ -5,3 +5,6 @@ In this WiKi you can take a look at the problem specification and all related wi
 ### Website link
 
 https://sites.google.com/view/bluewolfsolutions
+
+
+PS: We realized we worked wrongly on the first delivery (Block 1) so we had to redo the project in order to obtain a multimodular project required by the specification of the lab practice.
