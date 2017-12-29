@@ -1,4 +1,5 @@
 Link to -> [Testing Branch](https://github.com/PabloMoragaN/Spotif-G104/tree/Testing)
+
 This section is all about checking the proper functioning of some of the application features before making the first release. Below you can find the four test classes that we have created.
 
 ## TestAlbum
