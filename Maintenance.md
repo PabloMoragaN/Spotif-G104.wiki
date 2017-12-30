@@ -10,7 +10,7 @@ Most of our errors found is the PMD report were based in the existence of unused
 
 ![PMD Report Before Maintenance](https://github.com/Yulius67/ISO-II/blob/master/Images/PMDBefore.PNG)
 
-
+After fixing these simple errors this is the PMD report.
 **PMD after Maintenance:**
 
 ![PMD After Maintenace](https://github.com/Yulius67/ISO-II/blob/master/Images/PMDAfter.PNG)
