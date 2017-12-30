@@ -28,6 +28,6 @@ By looking at the JaCoCo report:
 
 ![General JaCoCo Report](https://github.com/Yulius67/ISO-II/blob/master/Images/JacoCoverage1.PNG)
 
-we can observe (obviating the presentation/persistence classes used for the execution of the programm) we have achieved a high coverage percentage:
+we can observe (obviating the presentation/persistence classes used for the execution of the program) we have achieved a high coverage percentage:
 
 ![Domain JaCoCo Report](https://github.com/Yulius67/ISO-II/blob/master/Images/JacoCoverage2.PNG)
