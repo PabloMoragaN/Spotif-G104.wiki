@@ -3,7 +3,7 @@ Link to [Maintenance Branch](https://github.com/PabloMoragaN/Spotif-G104/tree/Ma
 Screenshots provided are stored in our previous repository. [Screenshots Provided](https://github.com/Yulius67/ISO-II/tree/master/Images)
 
 # **MAINTENANCE PLAN**
-## **PMD REPORT-----------------------------------------------------------------------------------------------------**
+## **PMD REPORT**
 Most of our errors found is the PMD report were based in the existence of unused variables,fields and imports.
 
 **PMD before Maintenance:**
