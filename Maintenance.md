@@ -30,3 +30,8 @@ After dealing with the style erros found we managed to fix some of them.
 
 
 ## **FINDBUGS REPORT**
+ In the findbugs report we found 14 bugs.
+
+**Findbugs report before Maintenance**
+
+![Findbugs before maintenace](https://github.com/Yulius67/ISO-II/blob/master/Images/FindBugsBefore.PNG)
