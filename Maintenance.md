@@ -22,9 +22,13 @@ In the checkstyle report we found 464 errors. 107 (36'6%) of those errors were *
 
 ![Checkstyle Report before maintenance](https://github.com/Yulius67/ISO-II/blob/master/Images/Checkstyle1.PNG)
 
+**Errors Distribution**
+![Errors Distribution](https://github.com/Yulius67/ISO-II/blob/master/Images/Checkstyle3.PNG)
+
 The distribution of errors per classes is as follows.
 
 ![Checkstyle Report per classes before maintenance](https://github.com/Yulius67/ISO-II/blob/master/Images/Checkstyle2.PNG)
+
 
 After dealing with the style erros found we managed to fix some of them.
 
