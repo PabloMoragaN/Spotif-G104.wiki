@@ -2,7 +2,7 @@ Link to the [Testing Branch](https://github.com/PabloMoragaN/Spotif-G104/tree/Te
 
 This section is all about checking the proper functioning of some of the application features before making the first release. Below you can find the four test classes that we have created.
 
-##SUREFIRE REPORT
+## SUREFIRE REPORT
 ![Surefire Report](https://github.com/Yulius67/ISO-II/blob/master/Images/SurefireBefore1.PNG)
 
 
