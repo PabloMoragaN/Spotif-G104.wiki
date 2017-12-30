@@ -24,7 +24,9 @@ The tests of this class cover the function of login into the application as a us
 The tests of this class cover the fucntion of message interchange / message sending between users. We have developed 4 tests for this class, in which we test different kind of messages to be sent as well as null values to see possible mistankes. In the following link you can find the parameters, equivalence classes and test values for this Test Case, as well as the Pairwise, and MC/DC coverage. [TestSendMessage](https://docs.google.com/spreadsheets/d/1M9qFrZdtxieQUqdCVmyowWFACdB52bjH23B1EcQ6_Lg/edit#gid=0)
 
 
-By looking at the **JaCoCo report**:
+**## JaCoCo REPORT**:
+
+By looking at it
 
 ![General JaCoCo Report](https://github.com/Yulius67/ISO-II/blob/master/Images/JacoCoverage1.PNG)
 
