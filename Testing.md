@@ -2,6 +2,11 @@ Link to the [Testing Branch](https://github.com/PabloMoragaN/Spotif-G104/tree/Te
 
 This section is all about checking the proper functioning of some of the application features before making the first release. Below you can find the four test classes that we have created.
 
+##SUREFIRE REPORT
+[Surefire Report](https://github.com/Yulius67/ISO-II/blob/master/Images/SurefireBefore1.PNG)
+
+
+
 ## TestAlbum
 
 The tests of this class cover the function of checking if an album contains a certain song or not. We have developed 5 tests for this class. In the following link you can find the parameters, equivalence classes and test values for this Test Case, as well as the Pairwise, and MC/DC coverage. [TestAlbum](https://docs.google.com/spreadsheets/d/1cqgLG-mepa3TMyhxq8IYX19MbNRLctA5Q4TSySZmfgg/edit?usp=drive_web)
