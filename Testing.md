@@ -1,6 +1,9 @@
 Link to the [Testing Branch](https://github.com/PabloMoragaN/Spotif-G104/tree/Testing)
 
 
+Screenshots provided are stored in our previous repository. [Screenshots Provided](https://github.com/Yulius67/ISO-II/tree/master/Images)
+
+
 
 ## SUREFIRE REPORT
 ![Surefire Report](https://github.com/Yulius67/ISO-II/blob/master/Images/SurefireBefore1.PNG)
