@@ -34,7 +34,7 @@ The distribution of errors per classes is as follows.
 ![Checkstyle Report per classes before maintenance](https://github.com/Yulius67/ISO-II/blob/master/Images/Checkstyle2.PNG)
 
 
-After dealing with the style errors found and in order to deliver the practice on time we managed to lower them to 221 Errors..
+After dealing with the style errors found and in order to deliver the practice on time we managed to lower them to 221 errors.
 
 **Checkstyle Report after Maintenance:**
 
