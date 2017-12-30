@@ -3,6 +3,7 @@ Link to [Maintenance Branch](https://github.com/PabloMoragaN/Spotif-G104/tree/Ma
 # **MAINTENANCE PLAN**
 ## **PMD REPORT**
 Most of our errors found is the PMD report were based in the existence of unused variables,fields and imports.
+
 **PMD before Maintenance:**
 
 ![PMD Report Before Maintenance](https://github.com/Yulius67/ISO-II/blob/master/Images/PMDBefore.PNG)
@@ -16,6 +17,7 @@ Most of our errors found is the PMD report were based in the existence of unused
 In the checkstyle report we found 464 errors. 107 (36'6%) of those errors were **WhitespaceAround** errors, 47 (10%) were **JavaDocMethod** errors, 38 (8%) **DesignForExtension** errors and 27 (5%) **HiddenField** errors to name some of the most common ones we have got.
 
 **Checkstyle Report before Maintenance:**
+
 ![Checkstyle Report before maintenance](https://github.com/Yulius67/ISO-II/blob/master/Images/Checkstyle1.PNG)
 
 The distribution of errors per classes is as follows.
