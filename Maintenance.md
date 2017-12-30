@@ -34,10 +34,10 @@ The distribution of errors per classes is as follows.
 ![Checkstyle Report per classes before maintenance](https://github.com/Yulius67/ISO-II/blob/master/Images/Checkstyle2.PNG)
 
 
-After dealing with the style erros found we managed to fix some of them.
+After dealing with the style errors found and in order to deliver the practice on time we managed to fix some of them.
 
 **Checkstyle Report after Maintenance:**
-
+![Checkstyle Report After Maintenance](https://github.com/Yulius67/ISO-II/blob/master/Images/CheckStyleAfter.PNG)
 
 ## **FINDBUGS REPORT**
  In the findbugs report we found 14 bugs.
