@@ -4,6 +4,7 @@ Link to [Maintenance Branch](https://github.com/PabloMoragaN/Spotif-G104/tree/Ma
 ## **PMD REPORT**
 Most of our errors found is the PMD report were based in the existence of unused variables,fields and imports.
 **PMD before Maintenance:**
+
 ![PMD Report Before Maintenance](https://github.com/Yulius67/ISO-II/blob/master/Images/PMDBefore.PNG)
 
 
@@ -22,6 +23,7 @@ The distribution of errors per classes is as follows.
 ![Checkstyle Report per classes before maintenance](https://github.com/Yulius67/ISO-II/blob/master/Images/Checkstyle2.PNG)
 
 After dealing with the style erros found we managed to fix some of them.
+
 **Checkstyle Report after Maintenance:**
 
 
