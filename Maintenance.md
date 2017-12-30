@@ -47,8 +47,10 @@ After dealing with the style erros found we managed to fix some of them.
 ![Findbugs before maintenace](https://github.com/Yulius67/ISO-II/blob/master/Images/FindBugsBefore.PNG)
 
 6 of those bugs were High Priority -> Uninitialized fields or simple erros creating the constructor of a class and the remainder 8 were Medium Priority -> Mainly unused or unread fields.
-![Finbugs before bugs distributionn](https://github.com/Yulius67/ISO-II/blob/master/Images/FindBugs2Before.PNG)
+![Findbugs before bugs distributionn](https://github.com/Yulius67/ISO-II/blob/master/Images/FindBugs2Before.PNG)
 
 So after fixing these bugs the report looked like this:
 
 **Findbugs Report after Maintenance**
+
+![Findbugs after Maintenance](https://github.com/Yulius67/ISO-II/blob/master/Images/FindBugsAfter.PNG)
