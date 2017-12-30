@@ -1,5 +1,5 @@
 Link to [Maintenance Branch](https://github.com/PabloMoragaN/Spotif-G104/tree/Maintenance)
-Screenshots provided are stored in our previous repository. [https://github.com/Yulius67/ISO-II/tree/master/Images](Screenshots Provided)
+Screenshots provided are stored in our previous repository. [Screenshots Provided](https://github.com/Yulius67/ISO-II/tree/master/Images)
 
 # **MAINTENANCE PLAN**
 ## **PMD REPORT**
